@@ -1,0 +1,18 @@
+1. git init
+
+2. git add CRGitex1-durand.txt
+   git status
+   
+3. nano .gitignore
+Dans le .gitignore mettre:
+CRGitex1-durand.txt
+*.a
+
+4. touch fich1.c
+   git add fich1.c
+   git status
+   
+5. git commit -m "ajout 1"
+
+6. touch fich2.c
+   touch fich3.c
